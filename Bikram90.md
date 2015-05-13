@@ -50,7 +50,7 @@
 
 ---
 
-- [breath in](3:beep)
+- [breath in](http://3:beep)
 - [breath out](3:beep)
 - [breath in](3:beep)
 - [breath out](3:beep)
